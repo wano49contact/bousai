@@ -137,7 +137,7 @@ p.tx { font-size: 15.5px; line-height: 2; margin: 0 0 10px; color: #ddd6c9; }
   <header class="top">
     <p class="k">DOCUMENTARY SURVIVAL ・ 4 CHAPTERS + EXTRA <span class="lsw" role="group" aria-label="Language"><button type="button" data-lang="ja">日本語</button><button type="button" data-lang="en">English</button></span></p>
     <h1><span class="logo" role="img" aria-label="BOUSAI"><span class="lt">防災</span><span class="ls"><i>1902</i><span>UAL 232 / LZ 129 / ANDREA DORIA / HAKKODA</span><i>1989</i></span></span></h1>
-    <p class="tag">史実の事故を、その場にいた一人として。<br><span style="font-size:.8em">Real disasters, as one who was there.</span></p>
+    <p class="tag">史実の事故を、その場にいた一人として。<br><span style="font-size:.8em">Real disasters, through the eyes of someone who was there.</span></p>
   </header>
 
   <nav class="links" aria-label="Links">
@@ -149,7 +149,7 @@ p.tx { font-size: 15.5px; line-height: 2; margin: 0 0 10px; color: #ddd6c9; }
     <a class="lk" href="en/ch4.html">Chapter 4 — "The March into the Blizzard"<small>FREE ・ PLAY →</small></a>
     <div class="lk off" id="extraEn" aria-disabled="true">EXTRA ・ ???<small id="extraNoteEn">Unlocks after all 4 chapters</small></div>
     <p class="note">Best on a computer or a tablet held sideways, with headphones.</p>
-    <a class="lk" href="https://wanoazayaka.booth.pm/items/9100964" target="_blank" rel="noopener">BOOTH edition (all chapters, Japanese &amp; English)<small>¥200 →</small></a>
+    <a class="lk" href="https://wanoazayaka.booth.pm/items/9100964" target="_blank" rel="noopener">BOOTH version (all chapters, Japanese &amp; English)<small>¥200 →</small></a>
     <a class="lk" href="https://store.steampowered.com/app/5567230/" target="_blank" rel="noopener">Steam version (all chapters, JP/EN)<small>Steam →</small></a>
     <a class="lk" href="https://plicy.net/GamePlay/245193" target="_blank" rel="noopener">PLiCy version (browser, free)<small>PLiCy →</small></a>
     <a class="lk" href="https://www.youtube.com/watch?v=1_6HhfWjvTU" target="_blank" rel="noopener">Trailer (YouTube)<small>PV →</small></a>
@@ -170,7 +170,7 @@ p.tx { font-size: 15.5px; line-height: 2; margin: 0 0 10px; color: #ddd6c9; }
   <section>
     <h2>About the game</h2>
     <p class="tx">You live through a real accident from the very beginning, through the eyes of one person who was there. Nothing rushes you. You look around, think, and choose what to do. At the end, the History Notes show what really happened — and who survived, and how.</p>
-    <p class="tx">This is not a game made to frighten. It was made with respect for those who died, to learn from the record. Times, figures and quoted words follow the accident reports and other records; the main character and some people and conversations are fictional.</p>
+    <p class="tx">This is not a horror game. It was made with respect for those who died, to learn from the record. Times, figures and quoted words follow the accident reports and other records; the main character and some people and conversations are fictional.</p>
   </section>
 
   <section>
@@ -201,7 +201,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
     document.documentElement.lang = l;
     document.querySelectorAll('.wrap[data-l]').forEach(function (w) { w.hidden = w.dataset.l !== l; });
     document.querySelectorAll('.lsw button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.lang === l ? 'true' : 'false'); });
-    document.title = l === 'en' ? 'BOUSAI — Real disasters, as one who was there. | Official site' : '防災 ― 史実の事故を、その場にいた一人として。｜公式ページ';
+    document.title = l === 'en' ? 'BOUSAI — Real disasters, through the eyes of someone who was there. | Official site' : '防災 ― 史実の事故を、その場にいた一人として。｜公式ページ';
   }
   document.querySelectorAll('.lsw button').forEach(function (b) { b.addEventListener('click', function () { set(b.dataset.lang); }); });
   set(lang);
